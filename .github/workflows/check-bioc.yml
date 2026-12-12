@@ -70,7 +70,7 @@ env:
   has_RUnit: 'false'
   cache-version: 'cache-v1'
   run_docker: 'false'
-  bioc_version: 'bioc-devel'
+  bioc_version: '3.24'
   ## Valid options are:
   ##    "bioc-release"
   ##    "bioc-devel"
