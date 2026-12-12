@@ -36,7 +36,7 @@
 #' ## Explore the result
 #' genes_v31_hg19_chr21
 gencode_annotated_genes <- function(txdb) {
-    message(paste(Sys.time(), "annotating the transcripts"))
+    cli::cli_inform(c("i" = "{format(Sys.time())} annotating the transcripts"))
     genes <- bumphunter::annotateTranscripts(txdb,
         by = "gene",
         mappingInfo = list(

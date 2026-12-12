@@ -38,12 +38,12 @@
 #' ## Explore the result
 #' gs_v31_hg19_chr21
 gencode_genomic_state <- function(txdb) {
-    message(paste(Sys.time(), "making the GenomicState object"))
+    cli::cli_inform(c("i" = "{format(Sys.time())} making the {.cls GenomicState} object"))
     GenomicState <- derfinder::makeGenomicState(txdb)
 
 
     ## Add the gene symbols
-    message(paste(Sys.time(), "finding gene symbols"))
+    cli::cli_inform(c("i" = "{format(Sys.time())} finding gene symbols"))
     gene_gr <- GenomicFeatures::genes(txdb)
     gene_gr$symbol <- AnnotationDbi::mapIds(
         org.Hs.eg.db::org.Hs.eg.db,
@@ -52,7 +52,7 @@ gencode_genomic_state <- function(txdb) {
     )
     # table(is.na(gene_gr$symbol))
 
-    message(paste(Sys.time(), "adding gene symbols to the GenomicState"))
+    cli::cli_inform(c("i" = "{format(Sys.time())} adding gene symbols to the {.cls GenomicState}"))
     GenomicState <- lapply(GenomicState, function(gs) {
         stopifnot(max(unlist(gs$gene)) == length(gene_gr))
         gs$symbol <- IRanges::extractList(gene_gr$symbol, gs$gene)

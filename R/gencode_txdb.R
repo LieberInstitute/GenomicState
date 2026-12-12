@@ -64,11 +64,11 @@ gencode_txdb <- function(
     # return(txdb)
 
     ## Import the data
-    message(paste(Sys.time(), "importing", gtf_file))
+    cli::cli_inform(c("i" = "{format(Sys.time())} importing {.file {gtf_file}}"))
     gencode_gtf <- rtracklayer::import(gtf_file)
 
     ## Keep only the main chrs
-    message(paste(Sys.time(), "keeping relevant chromosomes"))
+    cli::cli_inform(c("i" = "{format(Sys.time())} keeping relevant chromosomes"))
     seqlevels(gencode_gtf, pruning.mode = "coarse") <- chrs
 
     # message(paste(Sys.time(), "preparing metadata"))
@@ -78,7 +78,7 @@ gencode_txdb <- function(
         taxonomyId = NA, miRBaseBuild = NA, metadata = NULL
     )
 
-    message(paste(Sys.time(), "building the txdb object"))
+    cli::cli_inform(c("i" = "{format(Sys.time())} building the {.cls TxDb} object"))
     gr <- txdbmaker:::.tidy_seqinfo(
         gr = gencode_gtf,
         chrominfo = Seqinfo::Seqinfo(genome = genome)
