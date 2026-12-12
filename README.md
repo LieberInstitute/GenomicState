@@ -15,6 +15,7 @@ support](https://bioconductor.org/shields/posts/GenomicState.svg)](https://suppo
 coverage](https://codecov.io/gh/LieberInstitute/GenomicState/branch/devel/graph/badge.svg)](https://codecov.io/gh/LieberInstitute/GenomicState?branch=devel)
 [![R build
 status](https://github.com/LieberInstitute/GenomicState/actions/workflows/check-bioc.yml/badge.svg)](https://github.com/LieberInstitute/GenomicState/actions/workflows/check-bioc.yml)
+[![r-universe](https://github.com/LieberInstitute/GenomicState/actions/workflows/r-universe.yml/badge.svg)](https://github.com/LieberInstitute/GenomicState/actions/workflows/r-universe.yml)
 [![GitHub
 issues](https://img.shields.io/github/issues/LieberInstitute/GenomicState)](https://github.com/LieberInstitute/GenomicState/issues)
 [![GitHub
