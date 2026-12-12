@@ -40,8 +40,9 @@ Suggests:
     GenomicRanges,
     covr
 VignetteBuilder: knitr
-URL: https://github.com/LieberInstitute/GenomicState
-BugReports: https://support.bioconductor.org/t/GenomicState
+URL: https://github.com/LieberInstitute/GenomicState,
+    https://research.libd.org/GenomicState/
+BugReports: https://support.bioconductor.org/tag/GenomicState
 biocViews: Homo_sapiens, TxDb, AnnotationHub, AnnotationData
 Depends: 
     AnnotationHub
