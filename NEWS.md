@@ -1,3 +1,12 @@
+# GenomicState 0.99.20
+
+BUG FIXES
+
+* `gencode_txdb()` no longer passes the `miRBaseBuild` argument to the
+internal `txdbmaker:::.prepareGFFMetadata()` function. `txdbmaker` removed this
+argument in version 1.7.1, which made `gencode_txdb()` fail with the error
+"unused argument (miRBaseBuild = NA)".
+
 # GenomicState 0.99.19
 
 SIGNIFICANT USER-VISIBLE CHANGES

@@ -75,7 +75,7 @@ gencode_txdb <- function(
     metadata <- txdbmaker:::.prepareGFFMetadata(
         file = gtf_file,
         dataSource = NA, organism = "Homo sapiens",
-        taxonomyId = NA, miRBaseBuild = NA, metadata = NULL
+        taxonomyId = NA, metadata = NULL
     )
 
     cli::cli_inform(c("i" = "{format(Sys.time())} building the {.cls TxDb} object"))
