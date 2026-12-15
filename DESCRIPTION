@@ -1,11 +1,14 @@
 Package: GenomicState
 Title: Build and access GenomicState objects for use with derfinder tools from
     sources like Gencode
-Version: 0.99.20
-Date: 2026-12-12
-Authors@R: 
+Version: 0.99.21
+Date: 2026-12-15
+Authors@R: c(
     person("Leonardo", "Collado-Torres", role = c("aut", "cre"), 
-    email = "lcolladotor@gmail.com", comment = c(ORCID = "0000-0003-2140-308X"))
+    email = "lcolladotor@gmail.com", comment = c(ORCID = "0000-0003-2140-308X")),
+    person("Nicholas", "Eagles", role = "ctb",
+    email = "nickeagles77@gmail.com", comment = c(ORCID = "0000-0002-9808-5254"))
+    )
 Description: This package contains functions for building GenomicState objects
     from different annotation sources such as Gencode. It also provides access
     to these files at JHPCE.
@@ -27,7 +30,6 @@ Imports:
     methods,
     txdbmaker
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
 Suggests: 
     knitr,
     rmarkdown,
@@ -48,3 +50,4 @@ BugReports: https://support.bioconductor.org/tag/GenomicState
 biocViews: Homo_sapiens, TxDb, AnnotationHub, AnnotationData
 Depends: 
     AnnotationHub
+Config/roxygen2/version: 8.1.2

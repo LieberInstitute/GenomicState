@@ -10,5 +10,7 @@ import(AnnotationHub)
 importFrom(Seqinfo,"seqlevels<-")
 importFrom(methods,is)
 importFrom(rlang,inform)
-importFrom(txdbmaker,makeTxDbFromGFF)
-importFrom(txdbmaker,makeTxDbFromGRanges)
+importFrom(txdbmaker,
+  makeTxDbFromGFF,
+  makeTxDbFromGRanges
+)
