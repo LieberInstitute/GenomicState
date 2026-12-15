@@ -356,7 +356,7 @@ Gencode version 31 on hg19 coordinates.</p>
 <span></span>
 <span><span class="co">## Build the GenomicState and annotated genes</span></span>
 <span><span class="va">genes_v31_hg19_chr21</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/gencode_annotated_genes.html">gencode_annotated_genes</a></span><span class="op">(</span><span class="va">txdb_v31_hg19_chr21</span><span class="op">)</span></span>
-<span><span class="co">#&gt; <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:32:20 annotating the transcripts</span></span>
+<span><span class="co">#&gt; <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:12:01 annotating the transcripts</span></span>
 <span><span class="co">#&gt; No annotationPackage supplied. Trying org.Hs.eg.db.</span></span>
 <span><span class="co">#&gt; Loading required package: org.Hs.eg.db</span></span>
 <span><span class="co">#&gt; </span></span>
@@ -366,15 +366,15 @@ Gencode version 31 on hg19 coordinates.</p>
 <span><span class="co">#&gt; Annotating genes.</span></span>
 <span><span class="co">#&gt; 'select()' returned 1:many mapping between keys and columns</span></span>
 <span><span class="va">gs_v31_hg19_chr21</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/gencode_genomic_state.html">gencode_genomic_state</a></span><span class="op">(</span><span class="va">txdb_v31_hg19_chr21</span><span class="op">)</span></span>
-<span><span class="co">#&gt; <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:32:34 making the <span style="color: #0000BB;">&lt;GenomicState&gt;</span> object</span></span>
+<span><span class="co">#&gt; <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:12:26 making the <span style="color: #0000BB;">&lt;GenomicState&gt;</span> object</span></span>
 <span><span class="co">#&gt; Warning: replacing previous import 'S4Arrays::makeNindexFromArrayViewport' by</span></span>
 <span><span class="co">#&gt; 'DelayedArray::makeNindexFromArrayViewport' when loading 'SummarizedExperiment'</span></span>
 <span><span class="co">#&gt; extendedMapSeqlevels: sequence names mapped from NCBI to UCSC for species homo_sapiens</span></span>
 <span><span class="co">#&gt; 'select()' returned 1:1 mapping between keys and columns</span></span>
-<span><span class="co">#&gt; <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:32:42 finding gene symbols</span></span>
+<span><span class="co">#&gt; <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:12:36 finding gene symbols</span></span>
 <span><span class="co">#&gt; 'select()' returned 1:many mapping between keys and columns</span></span>
 <span><span class="co">#&gt; </span></span>
-<span><span class="co">#&gt; <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:32:42 adding gene symbols to the <span style="color: #0000BB;">&lt;GenomicState&gt;</span></span></span></code></pre></div>
+<span><span class="co">#&gt; <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:12:36 adding gene symbols to the <span style="color: #0000BB;">&lt;GenomicState&gt;</span></span></span></code></pre></div>
 <p>You can alternatively use the files hosted in <em><a href="https://bioconductor.org/packages/3.24/AnnotationHub" class="external-link">AnnotationHub</a></em>
 (Morgan and Shepherd, 2026) which will be faster in general.</p>
 <div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
@@ -492,14 +492,14 @@ or downloaded from <em><a href="https://bioconductor.org/packages/3.24/Annotatio
 <span>    regions <span class="op">=</span> <span class="va">regions</span>,</span>
 <span>    genomicState <span class="op">=</span> <span class="va">gs_v31_hg19_chr21</span><span class="op">$</span><span class="va">fullGenome</span>, minoverlap <span class="op">=</span> <span class="fl">1</span></span>
 <span><span class="op">)</span></span>
-<span><span class="co">#&gt; 2026-12-15 05:32:52.495129 annotateRegions: counting</span></span>
-<span><span class="co">#&gt; 2026-12-15 05:32:52.541342 annotateRegions: annotating</span></span>
+<span><span class="co">#&gt; 2026-12-15 15:12:49.109741 annotateRegions: counting</span></span>
+<span><span class="co">#&gt; 2026-12-15 15:12:49.174782 annotateRegions: annotating</span></span>
 <span></span>
 <span><span class="co">## Obtain fullCov object</span></span>
 <span><span class="va">fullCov</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span><span class="st">"chr21"</span> <span class="op">=</span> <span class="va">genomeDataRaw</span><span class="op">$</span><span class="va">coverage</span><span class="op">)</span></span>
 <span><span class="va">regionCov</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/derfinder/man/getRegionCoverage.html" class="external-link">getRegionCoverage</a></span><span class="op">(</span>fullCov <span class="op">=</span> <span class="va">fullCov</span>, regions <span class="op">=</span> <span class="va">regions</span><span class="op">)</span></span>
-<span><span class="co">#&gt; 2026-12-15 05:32:52.626338 getRegionCoverage: processing chr21</span></span>
-<span><span class="co">#&gt; 2026-12-15 05:32:52.646392 getRegionCoverage: done processing chr21</span></span></code></pre></div>
+<span><span class="co">#&gt; 2026-12-15 15:12:49.287267 getRegionCoverage: processing chr21</span></span>
+<span><span class="co">#&gt; 2026-12-15 15:12:49.318759 getRegionCoverage: done processing chr21</span></span></code></pre></div>
 <p>And now we can make the example plot as shown below.</p>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## now make the plot</span></span>
@@ -659,9 +659,9 @@ and Jaffe, 2017)</li>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://yihui.org/knitr/" class="external-link">"knitr"</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/pkg/knitr/man/knit.html" class="external-link">knit</a></span><span class="op">(</span><span class="st">"GenomicState.Rmd"</span>, tangle <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <p>Date the vignette was generated.</p>
-<pre><code><span><span class="co">#&gt; [1] "2026-12-15 05:32:53 UTC"</span></span></code></pre>
+<pre><code><span><span class="co">#&gt; [1] "2026-12-15 15:12:50 UTC"</span></span></code></pre>
 <p>Wallclock time spent generating the vignette.</p>
-<pre><code><span><span class="co">#&gt; Time difference of 49.226 secs</span></span></code></pre>
+<pre><code><span><span class="co">#&gt; Time difference of 1.125 mins</span></span></code></pre>
 <p><code>R</code> session information.</p>
 <pre><code><span><span class="co">#&gt; <span style="color: #00BBBB; font-weight: bold;">─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────</span></span></span>
 <span><span class="co">#&gt;  <span style="color: #555555; font-style: italic;">setting </span> <span style="color: #555555; font-style: italic;">value</span></span></span>
@@ -769,9 +769,9 @@ and Jaffe, 2017)</li>
 <span><span class="co">#&gt;  locfit               * 1.5-9.12   <span style="color: #555555;">2025-03-05</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">#&gt;  lubridate              1.9.5      <span style="color: #555555;">2026-02-04</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">#&gt;  magrittr               2.0.5      <span style="color: #555555;">2026-04-04</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
-<span><span class="co">#&gt;  Matrix                 1.7-7      <span style="color: #555555;">2026-12-07</span> <span style="color: #555555;">[3]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
+<span><span class="co">#&gt;  Matrix                 1.7-8      <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[3]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">#&gt;  MatrixGenerics         1.26.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
-<span><span class="co">#&gt;  matrixStats            1.5.0      <span style="color: #555555;">2025-01-07</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
+<span><span class="co">#&gt;  matrixStats            1.6.0      <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">#&gt;  memoise                2.0.1      <span style="color: #555555;">2021-11-26</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">#&gt;  nnet                   7.3-21     <span style="color: #555555;">2026-08-03</span> <span style="color: #555555;">[3]</span> <span style="color: #555555;">CRAN (R 4.6.2)</span></span></span>
 <span><span class="co">#&gt;  org.Hs.eg.db         * 3.24.6     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor</span></span></span>
