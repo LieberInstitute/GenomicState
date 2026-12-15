@@ -12,12 +12,23 @@ This package contains functions for building GenomicState objects from different
 Useful links:
 \itemize{
   \item \url{https://github.com/LieberInstitute/GenomicState}
-  \item Report bugs at \url{https://support.bioconductor.org/t/GenomicState}
+  \item \url{https://research.libd.org/GenomicState/}
+  \item Report bugs at \url{https://support.bioconductor.org/tag/GenomicState}
 }
 
 }
 \author{
 \strong{Maintainer}: Leonardo Collado-Torres \email{lcolladotor@gmail.com} (\href{https://orcid.org/0000-0003-2140-308X}{ORCID})
+
+Authors:
+\itemize{
+  \item Leonardo Collado-Torres \email{lcolladotor@gmail.com} (\href{https://orcid.org/0000-0003-2140-308X}{ORCID})
+}
+
+Other contributors:
+\itemize{
+  \item Nicholas Eagles \email{nickeagles77@gmail.com} (\href{https://orcid.org/0000-0002-9808-5254}{ORCID}) [contributor]
+}
 
 }
 \keyword{internal}

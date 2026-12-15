@@ -1,3 +1,10 @@
+# GenomicState 0.99.21
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* Added Nicholas J. Eagles (@Nick-Eagles) as a contributor (`ctb`). Nick
+helps maintain `GenomicState`.
+
 # GenomicState 0.99.20
 
 BUG FIXES
